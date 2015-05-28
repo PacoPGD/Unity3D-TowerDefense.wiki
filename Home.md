@@ -2,6 +2,13 @@
 
 If you want to make a pull request you can if you indicate clearly that changes or improvements you have made .
 
+Controls:
+1-2: Select active tower.
+LeftClick: Create tower.
+RightClick: Rotate camera.
+ScrollWheel: Zoom camera.
+If mouse is in border of screen the camera move.
+
 Game parameters editables in Unity:
 Main camera have 2 scripts:
 * Camera Movement: Move Speed, Zoom Speed, Rot Speed and Natural motion
