@@ -38,3 +38,6 @@ Assets Links
 * Crystal: http://tf3dm.com/3d-model/crystal-72166.html
 
 * enemies: https://www.assetstore.unity3d.com/en/#!/content/15159
+
+
+VIDEO DEMOSTRATION: http://youtu.be/y1bVQoNbaZQ
